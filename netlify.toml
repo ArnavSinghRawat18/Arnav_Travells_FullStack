@@ -1,0 +1,25 @@
+# Netlify Configuration for React Frontend
+[build]
+  base = "Arnav_Travells_Frontend"
+  publish = "Arnav_Travells_Frontend/build"
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "18"
+  REACT_APP_API_URL = "https://your-backend-name.onrender.com"
+  REACT_APP_API_BASE = "https://your-backend-name.onrender.com"
+
+# Redirect all routes to index.html for React Router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
