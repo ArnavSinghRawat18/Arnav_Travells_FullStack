@@ -1,0 +1,23 @@
+{
+  "name": "arnav-travells-fullstack",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo containing Arnav Travells frontend and backend.",
+  "workspaces": [
+    "Arnav_Travells_Frontend",
+    "Arnav_Travels-Backend-"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace Arnav_Travells_Frontend start",
+    "dev:backend": "npm --workspace Arnav_Travels-Backend- run dev",
+    "dev": "concurrently -n backend,frontend -c magenta,cyan \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:frontend": "npm --workspace Arnav_Travells_Frontend run build",
+    "test:backend": "npm --workspace Arnav_Travels-Backend- test",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "jest": "^30.1.1",
+    "supertest": "^7.1.4"
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "68a60c4b57253494f0471e2b",
+    "username": "Arnav",
+    "number": "123456789",
+    "email": "arnav@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a60eeb57253494f0471e2d",
+    "username": "Ashish",
+    "number": "12345678911",
+    "email": "ashish@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a6127589a52ac636439a14",
+    "username": "Jay",
+    "number": "1234522678911",
+    "email": "jay@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a763407b8cdd33692473f5",
+    "username": "chinmoy",
+    "number": "9819071981",
+    "email": "chinmoy@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a7653f6d8ef746f2064705",
+    "username": "chinmoy1",
+    "number": "98190719181",
+    "email": "chinmo1y@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a765936d8ef746f2064707",
+    "username": "postman_token_test_1988236144",
+    "number": "9000048043",
+    "email": "token_test@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a769297334813fb736fad9",
+    "username": "test_user_971228885",
+    "number": "9000009895",
+    "email": "test@example.com",
+    "__v": 0
+  },
+  {
+    "_id": "68a7694c7334813fb736fadd",
+    "username": "chinmoy11",
+    "number": "981907119181",
+    "email": "chinmo11y@gmail.com",
+    "__v": 0
+  },
+  {
+    "_id": "68b2e164db1716ea9999fbaa",
+    "username": "e2e_user_572695",
+    "number": "995160237",
+    "email": "e2e_user_572695@example.test",
+    "createdAt": "2025-08-30T11:32:52.851Z",
+    "updatedAt": "2025-08-30T11:32:52.851Z",
+    "__v": 0
+  }
+]
